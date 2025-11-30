@@ -1,0 +1,25 @@
+{
+  "name": "eu-ai-act-compliance-kit",
+  "version": "1.0.0",
+  "description": "Interactive compliance checklist and risk calculator for EU AI Act",
+  "keywords": [
+    "eu-ai-act",
+    "compliance",
+    "gdpr",
+    "ai-regulation",
+    "risk-assessment",
+    "ai-security",
+    "legal-tech"
+  ],
+  "author": "DeviDevs <contact@devidevs.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Serathill/eu-ai-act-compliance-kit"
+  },
+  "homepage": "https://devidevs.com/blog/compliance/eu-ai-act",
+  "bugs": {
+    "url": "https://github.com/Serathill/eu-ai-act-compliance-kit/issues",
+    "email": "compliance@devidevs.com"
+  }
+}
